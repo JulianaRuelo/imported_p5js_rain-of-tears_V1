@@ -1,0 +1,47 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+
+/* --------------------
+--------LAYOUT---------
+-------------------- */
+
+.wrapper {
+    max-width: 1275px;
+    margin: auto; 
+    /* centres the container */
+    padding: 80px;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* --------------------
+--------COLOURS--------
+-------------------- */
+
+.pink {
+    color: var(--pink, #FF9EE2);
+}
+
+.yellow {
+    color: var(--yellow, #FFE875);
+}
+
+.blue {
+    color: var(--blue, #ACF5FF);
+}
